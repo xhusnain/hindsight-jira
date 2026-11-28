@@ -30,6 +30,9 @@ Returns up to 5 decisions, most relevant first, each with `key`, `title`, `state
 ### get-decision
 Full detail for one key such as `PLAT-D6`: the decision, `history` (captured, edited, confirmed, reversed...)
 and `replacedEarlier` (older decisions this one replaced). Use it to explain how a choice changed over time.
+When present, `whoToAsk` comes from the Atlassian Teamwork Graph (read as the user): the decision maker's `teams`,
+teammates in `askAlso`, and `goals` and `pullRequests` linked to the source issue. Use it to tell the user who to
+talk to before changing the decision.
 
 ### check-contradiction
 Before creating a ticket or making a change, pass the plan as `text` plus `projectKey`.
